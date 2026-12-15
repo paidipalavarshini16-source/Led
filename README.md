@@ -1,5 +1,5 @@
 #define led1=3
-#define led2 =
+#define led2=5
 
 void setup()
 {
