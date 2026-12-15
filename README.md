@@ -1,6 +1,6 @@
-#define led1=4
-#define led2=5
-#define led3=6
+#define led1=4;
+#define led2=5;
+#define led3=6;
 
 void setup()
 {
